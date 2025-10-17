@@ -9,6 +9,14 @@ Windows (PowerShell):
 ```powershell
 $env:GROQ_API_KEY="sk_..."
 ```
+
+### Las siguientes librerias deben estar instaladas:
+
+```bash
+pip install requests
+```
+Ademas de python 3.9 o superior
+
 --------------------------
 ### Ejemplos de Formato de Ejecucion
 (Lo que se ejecuta en la consola de comandos)
