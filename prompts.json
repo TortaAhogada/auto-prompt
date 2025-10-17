@@ -1,0 +1,31 @@
+[
+  {
+    "objective": "Quiero un prompt para generar historias cortas de terror de 400-600 palabras con giro final, para público adulto.",
+    "audience": "lectores generales",
+    "tone": "tenso y sugerente",
+    "output_pref": "markdown con secciones: Premisa, Desarrollo, Giro, Cierre",
+    "model": "llama-3.1-8b-instant",
+    "template": {
+      "role": "Generador de historias cortas de terror",
+      "context": "Público adulto, terror, giro final",
+      "task": "Crear una historia corta de terror de 400-600 palabras con un giro final inesperado",
+      "constraints": [
+        "La historia debe tener un tono tenso y sugerente",
+        "El público objetivo son lectores generales",
+        "La longitud de la historia debe ser de 400-600 palabras",
+        "La historia debe tener un giro final inesperado",
+        "No se permiten elementos de terror explícitos o gráficos"
+      ],
+      "output_format": "markdown con secciones: Premisa, Desarrollo, Giro, Cierre",
+      "quality_criteria": [
+        "La historia debe ser coherente y lógica",
+        "El giro final debe ser inesperado pero no imposible",
+        "La historia debe tener un ritmo constante y mantener la tensión",
+        "La escritura debe ser clara y concisa"
+      ],
+      "prompt_final": "Crea una historia corta de terror de 400-600 palabras con un giro final inesperado para público adulto. Utiliza un tono tenso y sugerente. La historia debe tener secciones: Premisa, Desarrollo, Giro, Cierre. Asegúrate de que la historia sea coherente y lógica, y que el giro final sea inesperado pero no imposible. Utiliza markdown para estructurar la historia."
+    },
+    "_saved_at": "2025-10-17T04:43:38.331016Z",
+    "_id": 1
+  }
+]
